@@ -23,10 +23,5 @@
     <!-- 6.12.0 is the last MIT-licensed release; 7.x+ are under a commercial license. -->
     <PackageReference Include="FluentAssertions" Version="6.12.0" />
   </ItemGroup>
-  <ItemGroup>
-    <!-- Entitlement is checked where a simulation is built. Free locally and on public
-         repositories; private CI needs a licence. -->
-    <PackageReference Include="SiliconTwin.Licensing" Version="1.0.0" />
-  </ItemGroup>
 
 </Project>
