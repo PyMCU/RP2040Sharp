@@ -5,6 +5,14 @@ All notable changes to **RP2040Sharp** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Removed: the TestKit no longer checks a licence in CI
+
+Building a simulation no longer calls `SiliconTwin.Licensing`, and the `SiliconTwin.Licensing` package dependency is dropped. Testing firmware is free on a developer machine and in any CI pipeline, public or private, with no key and no account. `SILICONTWIN_LICENSE` and `~/.silicontwin/license.key` are no longer read, so the variable can be deleted from CI settings. Versions 1.1.0 through 1.2.3 asked for a key in private CI; update to the next release.
+
+- **Licence text:** the Additional Use Grant in `LICENSE-BUSL.txt` now says automated pipelines are free in public and private repositories alike. Embedding, distributing or hosting the emulator in a product or service sold for a fee still needs a commercial licence.
+
 ## [1.2.3] - 2026-11-05
 
 ### Fixed: a host no longer has to call Dispose to free the machine

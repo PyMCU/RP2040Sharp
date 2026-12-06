@@ -23,15 +23,8 @@ Additional Use Grant: You may copy, modify, create derivative works of, redistri
                       This grant covers use by anyone, at any organization, whatever
                       its size: writing, running, debugging, inspecting and profiling
                       software with the Licensed Work on your own machine is free of
-                      charge, and so is using it in the automated pipelines of public
-                      repositories.
-
-                      Separately from this License, some editions of the Licensed Work
-                      check an entitlement before running inside a private continuous-
-                      integration system. That check, and the hosted service behind it,
-                      are governed by the Licensor's own terms of service rather than by
-                      this License; see the project documentation. Nothing in this
-                      paragraph restricts the rights granted above.
+                      charge, and so is using it in automated pipelines, in public and
+                      private repositories alike.
 
 Change Date:          2030-07-11
 Change License:       MIT
